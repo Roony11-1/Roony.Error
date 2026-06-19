@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Roony.Error.Rest</RootNamespace>
+    <AssemblyName>Roony.Error.Rest</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Roony</Authors>
+    <Description>HTTP status mapping for Roony.Error</Description>
+    <PackageId>Roony.Error.Rest</PackageId>
+    <PackageTags>error-handling;rest;http-status</PackageTags>
+    
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Roony.Error.Core\Roony.Error.Core.csproj" />
+  </ItemGroup>
+
+</Project>

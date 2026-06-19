@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/SampleApi/SampleApi.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Roony.Error.AspNetCore/Roony.Error.AspNetCore.csproj" />
+    <Project Path="src/Roony.Error.Core/Roony.Error.Core.csproj" />
+    <Project Path="src/Roony.Error.Rest/Roony.Error.Rest.csproj" />
+  </Folder>
+</Solution>
